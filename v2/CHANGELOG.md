@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.37.2](https://github.com/wundergraph/graphql-go-tools/compare/v2.37.1...v2.37.2) (2026-12-17)
+
+
+### Bug Fixes
+
+* **parser:** return early on certain types and values in parser ([#1903](https://github.com/wundergraph/graphql-go-tools/issues/1903)) ([ff58267](https://github.com/wundergraph/graphql-go-tools/commit/ff58267484abb537ec82782d511e39785adb996d))
+
 ## [2.37.1](https://github.com/wundergraph/graphql-go-tools/compare/v2.37.0...v2.37.1) (2026-12-17)
 
 
